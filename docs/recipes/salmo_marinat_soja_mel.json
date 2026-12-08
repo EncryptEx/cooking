@@ -1,0 +1,219 @@
+{
+  "title": {
+    "en": "Salmon Marinated with Soy and Honey",
+    "es": "Salmón marinado con soja y miel",
+    "cat": "Salmó marinat amb soja i mel",
+    "sv": "Lax marinerad med soja och honung"
+  },
+  "author": "Jaume",
+  "development": false,
+  "categories": [
+    "mains"
+  ],
+  "description": {
+    "en": "For 1 kg of raw salmon in small cubes, we make a poke-style soy and honey marinade!",
+    "es": "Para 1 kg de salmón crudo en daditos, hacemos una marinada de soja y miel estilo poke.",
+    "cat": "Per 1 kg de salmó cru en dauets, fem una marinada de soja i mel estil poke!",
+    "sv": "Till 1 kg rå lax i små tärningar gör vi en poke-inspirerad marinad med soja och honung."
+  },
+  "portion": {
+    "type": "units",
+    "value": 1,
+    "unit": "kg"
+  },
+  "ingredients": [
+    {
+      "group": {
+        "en": "Salmon",
+        "es": "Salmón",
+        "cat": "Salmó",
+        "sv": "Lax"
+      },
+      "items": [
+        {
+          "id": "salmon",
+          "ingredient": "salmon",
+          "value": 1,
+          "unit": "kg",
+          "text": {
+            "en": "(raw)",
+            "es": "crudo",
+            "cat": "cru",
+            "sv": "(rå)"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Marinade",
+        "es": "Marinada",
+        "cat": "Marinada",
+        "sv": "Marinad"
+      },
+      "items": [
+        {
+          "id": "soy_sauce",
+          "ingredient": "soy_sauce",
+          "value": 6,
+          "unit": "tbsp",
+          "text": {
+            "en": "(90 ml)",
+            "es": "(90 ml)",
+            "cat": "(90 ml)",
+            "sv": "(90 ml)"
+          }
+        },
+        {
+          "id": "honey",
+          "ingredient": "honey",
+          "value": 2,
+          "unit": "tbsp",
+          "text": {
+            "en": "(30 ml)",
+            "es": "(30 ml)",
+            "cat": "(30 ml)",
+            "sv": "(30 ml)"
+          }
+        },
+        {
+          "id": "sesame_oil",
+          "ingredient": "sesame_oil",
+          "value": 2,
+          "unit": "tsp",
+          "text": {
+            "en": "or olive oil",
+            "es": "o de oliva",
+            "cat": "o d'oliva",
+            "sv": "eller olivolja"
+          }
+        },
+        {
+          "id": "lemon_juice",
+          "ingredient": "lemon_juice",
+          "value": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "black_pepper",
+          "ingredient": "black_pepper",
+          "value": 0,
+          "unit": "to_taste"
+        },
+        {
+          "id": "ginger",
+          "ingredient": "ginger",
+          "value": 0,
+          "unit": "as_needed",
+          "text": {
+            "en": "optional",
+            "es": "opcional",
+            "cat": "opcional",
+            "sv": "valfritt"
+          }
+        },
+        {
+          "id": "sesame",
+          "ingredient": "sesame",
+          "value": 0,
+          "unit": "as_needed",
+          "text": {
+            "en": "optional",
+            "es": "opcional",
+            "cat": "opcional",
+            "sv": "valfritt"
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "text": {
+        "en": "Important: because you will eat it raw, make sure the salmon is fresh enough, that it has been kept refrigerated at 4 °C or below, and that it is suitable for raw consumption. Marinating it does not remove the bacteria.",
+        "es": "Importante: como lo vas a comer crudo, asegúrate de que el salmón esté lo bastante fresco, de que se haya mantenido refrigerado a 4 °C o menos y de que sea adecuado para consumir crudo. Marinarlo no elimina las bacterias.",
+        "cat": "Important: com que el menjaràs cru, assegura't que el salmó sigui prou fresc, que s'hagi mantingut refrigerat a 4 °C o menys i que sigui adequat per consumir cru. Marinar-lo no elimina els bacteris.",
+        "sv": "Viktigt: eftersom du ska äta den rå, se till att laxen är tillräckligt färsk, att den har hållits kyld vid 4 °C eller lägre och att den är lämplig att äta rå. Att marinera den tar inte bort bakterierna."
+      },
+      "ingredients": [
+        "salmon"
+      ]
+    },
+    {
+      "text": {
+        "en": "Cut the salmon into 1.5-2 cm cubes.",
+        "es": "Corta el salmón en daditos de 1,5-2 cm.",
+        "cat": "Talla el salmó en dauets d'1,5-2 cm.",
+        "sv": "Skär laxen i tärningar på 1,5-2 cm."
+      },
+      "ingredients": [
+        "salmon"
+      ]
+    },
+    {
+      "text": {
+        "en": "Mix the soy sauce, the honey, the oil and the lemon juice.",
+        "es": "Mezcla la soja, la miel, el aceite y el limón.",
+        "cat": "Barreja la soja, la mel, l'oli i la llimona.",
+        "sv": "Blanda sojan, honungen, oljan och citronen."
+      },
+      "ingredients": [
+        "soy_sauce",
+        "honey",
+        "sesame_oil",
+        "lemon_juice",
+        "black_pepper",
+        "ginger",
+        "sesame"
+      ]
+    },
+    {
+      "text": {
+        "en": "My trick: start with 5 tablespoons of soy sauce, taste the marinade before adding the fish, and add the sixth if you want a stronger flavour. That way it will not be excessively salty.",
+        "es": "Mi truco: empieza con 5 cucharadas de soja, prueba la marinada antes de añadir el pescado e incorpora la sexta si quieres un sabor más intenso. Así no quedará excesivamente salado.",
+        "cat": "El meu truc: comença amb 5 cullerades de soja, tasta la marinada abans d'afegir-hi el peix i incorpora la sisena si vols un gust més intens. Així no quedarà excessivament salat.",
+        "sv": "Mitt knep: börja med 5 matskedar soja, smaka av marinaden innan du tillsätter fisken och ta den sjätte om du vill ha en intensivare smak. Då blir den inte överdrivet salt."
+      },
+      "ingredients": [
+        "soy_sauce"
+      ]
+    },
+    {
+      "text": {
+        "en": "Add the salmon and mix gently.",
+        "es": "Añade el salmón y mezcla con suavidad.",
+        "cat": "Afegeix-hi el salmó i barreja suaument.",
+        "sv": "Tillsätt laxen och blanda försiktigt."
+      },
+      "ingredients": [
+        "salmon",
+        "soy_sauce",
+        "honey",
+        "sesame_oil",
+        "lemon_juice"
+      ]
+    },
+    {
+      "text": {
+        "en": "Leave it to marinate for 10-15 minutes in the fridge.",
+        "es": "Déjalo marinar 10-15 minutos en la nevera.",
+        "cat": "Deixa'l marinar 10-15 minuts a la nevera.",
+        "sv": "Låt den marinera i 10-15 minuter i kylen."
+      },
+      "ingredients": [
+        "salmon"
+      ]
+    },
+    {
+      "text": {
+        "en": "Serve it cold, with rice or as an appetizer.",
+        "es": "Sírvelo frío, con arroz o como aperitivo.",
+        "cat": "Serveix-lo fred, amb arròs o com a aperitiu.",
+        "sv": "Servera den kall, med ris eller som aptitretare."
+      },
+      "ingredients": [
+        "salmon"
+      ]
+    }
+  ]
+}
