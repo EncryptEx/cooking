@@ -708,6 +708,31 @@
   },
   {
     "title": {
+      "en": "Salmon Marinated with Soy and Honey",
+      "es": "Salmón marinado con soja y miel",
+      "cat": "Salmó marinat amb soja i mel",
+      "sv": "Lax marinerad med soja och honung"
+    },
+    "categories": [
+      "mains"
+    ],
+    "path": "recipes/salmo_marinat_soja_mel.json",
+    "image": "",
+    "author": "Jaume",
+    "development": false,
+    "ingredient_keys": [
+      "salmon",
+      "soy_sauce",
+      "honey",
+      "sesame_oil",
+      "lemon_juice",
+      "black_pepper",
+      "ginger",
+      "sesame"
+    ]
+  },
+  {
+    "title": {
       "en": "Spaghetti Carbonara",
       "es": "Espaguetis a la carbonara",
       "cat": "Espaguetis a la carbonara",
